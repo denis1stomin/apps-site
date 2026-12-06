@@ -20,4 +20,4 @@ You can change camera and photo access in your device’s settings. You can dele
 
 ## Contact
 
-For questions about this policy, use [Skelefilm support](/skelefilm/#support).
+For questions about this policy, use [Skelefilm support](../#support).

@@ -3,9 +3,9 @@ import Site from '../../layouts/Site.astro';
 const supportEmail = process.env.SUPPORT_EMAIL?.trim();
 const issuesUrl = 'https://github.com/denis1stomin/xray-cam/issues';
 ---
-<Site title="Skelefilm · App and support" description="Get help with Skelefilm, a live hand skeleton camera effect for iPhone.">
+<Site root="../" title="Skelefilm · App and support" description="Get help with Skelefilm, a live hand skeleton camera effect for iPhone.">
   <div class="app-heading">
-    <img src="/skelefilm-icon.png" width="104" height="104" alt="" />
+    <img src="../skelefilm-icon.png" width="104" height="104" alt="" />
     <div>
       <h1>Skelefilm</h1>
       <p class="subtitle">Live hand skeleton effect for iPhone</p>
@@ -25,5 +25,5 @@ const issuesUrl = 'https://github.com/denis1stomin/xray-cam/issues';
       {!supportEmail && ' Keep personal information out of public reports.'}
     </p>
   </section>
-  <p class="app-links"><a href="/skelefilm/privacy/">Privacy policy</a> <a href="/mediapipe-license.txt">Open-source license and notices</a></p>
+  <p class="app-links"><a href="./privacy/">Privacy policy</a> <a href="../mediapipe-license.txt">Open-source license and notices</a></p>
 </Site>

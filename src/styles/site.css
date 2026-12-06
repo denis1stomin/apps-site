@@ -1,13 +1,27 @@
 :root {
-  color-scheme: light;
+  color-scheme: light dark;
   font-family: system-ui, sans-serif;
-  color: #141d2e;
-  background: #f5f7fb;
+  color: var(--text);
+  background: var(--background);
   font-size: 100%;
   line-height: 1.65;
+  --background: #f5f7fb;
+  --surface: #ffffff;
+  --text: #141d2e;
   --muted: #4a5971;
   --line: #d3deec;
   --accent: #154e96;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0e1520;
+    --surface: #182332;
+    --text: #e8eef8;
+    --muted: #aab8cf;
+    --line: #36465c;
+    --accent: #9ac8ff;
+  }
 }
 
 * { box-sizing: border-box; }
@@ -25,7 +39,7 @@ h2 { margin: 1.65rem 0 .45rem; font-size: 1.4rem; }
 p { margin: 0 0 1rem; }
 .subtitle { margin: 0; color: var(--muted); }
 .card, .app-heading { display: flex; align-items: center; gap: clamp(.85rem, 4vw, 1.75rem); }
-.card { padding: clamp(1rem, 4vw, 1.5rem); background: white; border: 1px solid var(--line); border-radius: 1rem; }
+.card { padding: clamp(1rem, 4vw, 1.5rem); background: var(--surface); border: 1px solid var(--line); border-radius: 1rem; }
 .card h2, .app-heading h1 { margin: 0 0 .35rem; }
 .card p { margin-bottom: .35rem; }
 .app-heading { margin-bottom: 1.45rem; }

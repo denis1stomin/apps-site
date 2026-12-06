@@ -1,0 +1,9 @@
+---
+import Site from './Site.astro';
+const { title, description } = Astro.props.frontmatter;
+---
+<Site title={title} description={description}>
+  <p class="back"><a href="/skelefilm/">Skelefilm app and support</a></p>
+  <h1>{title}</h1>
+  <slot />
+</Site>

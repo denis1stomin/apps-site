@@ -1,0 +1,21 @@
+---
+import '../styles/site.css';
+const { title, description } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/skelefilm-icon.png" type="image/png" />
+    <title>{title}</title>
+  </head>
+  <body>
+    <header class="frame"><a class="brand" href="/">Denis Istomin · Apps</a></header>
+    <main class="frame"><slot /></main>
+    <footer class="frame"><a href="/">All apps</a></footer>
+  </body>
+</html>

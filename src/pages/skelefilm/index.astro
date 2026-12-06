@@ -1,7 +1,5 @@
 ---
 import Site from '../../layouts/Site.astro';
-const supportEmail = process.env.SUPPORT_EMAIL?.trim();
-const issuesUrl = 'https://github.com/denis1stomin/xray-cam/issues';
 ---
 <Site root="../" title="Skelefilm · App and support" description="Get help with Skelefilm, a live hand skeleton camera effect for iPhone.">
   <div class="app-heading">
@@ -16,13 +14,8 @@ const issuesUrl = 'https://github.com/denis1stomin/xray-cam/issues';
     <h2 id="support">Support</h2>
     <p>If the camera does not start, check that Skelefilm has camera access in your iPhone settings.</p>
     <p>
-      {supportEmail ? (
-        <a href={`mailto:${supportEmail}`}>Email Skelefilm support</a>
-      ) : (
-        <a href={issuesUrl}>Contact the developer through GitHub Issues</a>
-      )}.
+      <a href="mailto:skelefilm@denis1stomin.com">Email Skelefilm support</a>.
       Include your device model and iOS version.
-      {!supportEmail && ' Keep personal information out of public reports.'}
     </p>
   </section>
   <p class="app-links"><a href="./privacy/">Privacy policy</a> <a href="../mediapipe-license.txt">Open-source license and notices</a></p>

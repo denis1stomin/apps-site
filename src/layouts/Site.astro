@@ -1,6 +1,6 @@
 ---
 import '../styles/site.css';
-const { title, description, root } = Astro.props;
+const { title, description, root, icon = 'skelefilm-icon.png' } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 ---
 <!doctype html>
@@ -10,7 +10,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
-    <link rel="icon" href={root + 'skelefilm-icon.png'} type="image/png" />
+    <link rel="icon" href={root + icon} type="image/png" />
     <title>{title}</title>
   </head>
   <body>

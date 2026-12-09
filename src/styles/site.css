@@ -40,6 +40,7 @@ p { margin: 0 0 1rem; }
 .subtitle { margin: 0; color: var(--muted); }
 .card, .app-heading { display: flex; align-items: center; gap: clamp(.85rem, 4vw, 1.75rem); }
 .card { padding: clamp(1rem, 4vw, 1.5rem); background: var(--surface); border: 1px solid var(--line); border-radius: 1rem; }
+.card + .card { margin-top: 1rem; }
 .card h2, .app-heading h1 { margin: 0 0 .35rem; }
 .card p { margin-bottom: .35rem; }
 .app-heading { margin-bottom: 1.45rem; }
